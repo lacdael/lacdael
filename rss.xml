@@ -1,4 +1,69 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Wisdel.uk RSS Feed]]></title><description><![CDATA[Devlopment and news from Wisdel.uk]]></description><link>http://github.com/dylang/node-rss</link><generator>GatsbyJS</generator><lastBuildDate>Thu, 15 Oct 2026 07:45:09 GMT</lastBuildDate><item><title><![CDATA[Random Number Generation]]></title><description><![CDATA[Random number generation on STM32 To look at the details of random number generation in an embedded environment, I used an STM32 chip to…]]></description><link>https://lacdael.github.io/latest/rand</link><guid isPermaLink="false">https://lacdael.github.io/latest/rand</guid><pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;Random number generation on STM32&lt;/h1&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Wisdel.uk RSS Feed]]></title><description><![CDATA[Devlopment and news from Wisdel.uk]]></description><link>http://github.com/dylang/node-rss</link><generator>GatsbyJS</generator><lastBuildDate>Sat, 05 Dec 2026 16:46:34 GMT</lastBuildDate><item><title><![CDATA[canBUS sniffer]]></title><description><![CDATA[Building a hardware CAN bus sniffer Building a hardware canbus diagnostic tool that listens to traffic on a bus and shows the messages, with…]]></description><link>https://lacdael.github.io/latest/canbus_sniffer</link><guid isPermaLink="false">https://lacdael.github.io/latest/canbus_sniffer</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;Building a hardware CAN bus sniffer&lt;/h1&gt;
+&lt;p&gt;Building a hardware canbus diagnostic tool that listens to traffic on a bus and shows the messages, with descriptions retrieved from a lookup table: On a busy canbus system, raw CAN frames arrive much faster than you can read them in a terminal - a small display that keeps a current view of the messages on the bus, is a convenient diagnostics tool.&lt;/p&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 800px; &quot;
+    &gt;
+      &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 56.49999999999999%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAALABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAGBpLkzRRf/xAAaEAACAwEBAAAAAAAAAAAAAAABAwACEQQS/9oACAEBAAEFAl2BjVeIc1RxnSy11z//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAdEAACAgEFAAAAAAAAAAAAAAAAAQISEBEhQWFy/9oACAEBAAY/AlHnyWmpLXo2ExWeP//EABwQAQACAgMBAAAAAAAAAAAAAAEAIRFREDFBYf/aAAgBAQABPyHemqEOiaGAT2VPsYbsYUZMOuP/2gAMAwEAAgADAAAAENTv/8QAFREBAQAAAAAAAAAAAAAAAAAAARD/2gAIAQMBAT8QWf/EABQRAQAAAAAAAAAAAAAAAAAAABD/2gAIAQIBAT8QP//EABwQAQEAAgIDAAAAAAAAAAAAAAERAEEhMRBhkf/aAAgBAQABPxB0qb9HR3gB0oGp6HAEaCmOIjAIy84CA1OBPh4//9k=&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot; canbus Sniffer Image &quot;
+        title=&quot;&quot;
+        src=&quot;/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/4b190/can_sniffer.jpg&quot;
+        srcset=&quot;/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/e07e9/can_sniffer.jpg 200w,
+/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/066f9/can_sniffer.jpg 400w,
+/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/4b190/can_sniffer.jpg 800w,
+/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/e5166/can_sniffer.jpg 1200w,
+/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/b17f8/can_sniffer.jpg 1600w,
+/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/0f98f/can_sniffer.jpg 1920w&quot;
+        sizes=&quot;(max-width: 800px) 100vw, 800px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+    &lt;/span&gt;
+&lt;a href=&quot;https://youtu.be/x6b-BR5cQhU&quot;&gt; Watch the Video &lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;J1939 messages&lt;/h2&gt;
+&lt;p&gt;A J1939 CAN frame provides a PGN ( parameter group number ) identifier along with the payload. The PGN identifies the type of message the canbus frame is.&lt;/p&gt;
+&lt;p&gt;Reading diagnostic trouble codes are another form doing diagnostics on a canbus. Fault-code documents explain particular codes, which along with looking up PGNs message names, involves the same approach of looking up a number to find a description.&lt;/p&gt;
+&lt;h2&gt;The PGN J1939 lookup file&lt;/h2&gt;
+&lt;p&gt;The PGN description label needs to come from somewhere. The official J1939 spreadsheet dataset was used to build a lookup file. Each record in the file contains a PGN and a fixed amount of space for its label. The device therefore knows exactly how large a record is and can search it efficiently.&lt;/p&gt;
+&lt;p&gt;I compared the time taken to lookup data stored as JSON, CSV and fixed-width records:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;./build/j1939_lookup 44288
+Key: 44288  Test Count: 100
+CSV        14050 ns/lookup  value: Agricultural Guidance System Command
+JSON        2320 ns/lookup  value: Agricultural Guidance System Command
+TXT           49 ns/lookup  value: Agricultural Guidance System Command
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;Keeping up with the bus&lt;/h2&gt;
+&lt;p&gt;The canbus RTOS task receives a canbus packet and puts a small copy of it on a queue. A second task maintains a cache with timings and source and destination pairings, and looks up the PGN label. It sends updates for changed display lines to the display task through another queue.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;CAN interface → CAN task → frame queue → lookup and cache task
+                                         ↓ changed-row queue
+                                      display task → screen
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The display is slower than the canbus, so I do not redraw the whole screen for every received frame. The cache keeps one row for each message identity, and the screen only clears and redraws rows that changed.&lt;/p&gt;
+&lt;p&gt;For a test, an isobus Virtual Terminal server and a Virtual Terminal client communicating on a canbus was listened in on.&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Age:  0.9s  Count:    10  A2-&gt;&gt;FF E600#FEA1010102010003 Virtual Terminal-to-Node : VT Status message
+Age:  7.9s  Count:     1  A1-&gt;&gt;FF FE0D#01FFFFFFFFFFFFFF Working Set Master
+Age:  0.8s  Count:     7  A1-&gt;&gt;A2 E700#FF0003FFFFFFFFFF Node-to-Virtual Terminal : ECU CF Status message
+Age:  5.8s  Count:     1  A1-&gt;&gt;A2 EA00#0FFE00 Request :  Language Command
+Age:  5.0s  Count:     1  A1-&gt;&gt;A2 E700#C7FFFFFFFFFFFFFF Node-to-Virtual Terminal : Get Hardware Message
+Age:  5.0s  Count:     1  A2-&gt;&gt;A1 E600#C7FF0200F000F000 Virtual Terminal-to-Node : Get Hardware Message
+Age:  4.3s  Count:     1  A1-&gt;&gt;A2 E700#C2FFFFFFFFFFFFFF Node-to-Virtual Terminal : Get Number of Soft Keys
+Age:  4.3s  Count:     1  A2-&gt;&gt;A1 E600#C2FFFFFF503C0300 Virtual Terminal-to-Node : Get Number of Soft Keys
+Age:  3.6s  Count:     1  A1-&gt;&gt;A2 E700#DFFFFFFFFFFFFFFF Node-to-Virtual Terminal : Get Versions Message
+Age:  3.6s  Count:     1  A2-&gt;&gt;A1 EC00#100900020200E600 Transport Protocol - Connection Mgmt
+Age:  3.6s  Count:     2  A1-&gt;&gt;A2 EC00#13090002FF00E600 Transport Protocol - Connection Mgmt
+Age:  3.6s  Count:     2  A2-&gt;&gt;A1 EB00#023044FFFFFFFFFF Transport Protocol - Data Transfer
+Age:  3.5s  Count:     1  A1-&gt;&gt;A2 E700#D120202020303044 Node-to-Virtual Terminal : Load Version Command
+Age:  3.5s  Count:     1  A2-&gt;&gt;A1 E600#D1FFFFFFFF00FFFF Virtual Terminal-to-Node : Load Version Command
+Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Terminal : Change Numberic value command
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;Conclusion&lt;/h2&gt;
+&lt;p&gt;The sniffer provides a way to follow CAN traffic without trying to read every raw frame. It collects CAN bus frames, looks up the PGN where possible, and keeps a manageable cached list for the display. This makes it easier to inspect the messages being sent.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Random Number Generation]]></title><description><![CDATA[Random number generation on STM32 To look at the details of random number generation in an embedded environment, I used an STM32 chip to…]]></description><link>https://lacdael.github.io/latest/rand</link><guid isPermaLink="false">https://lacdael.github.io/latest/rand</guid><pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;Random number generation on STM32&lt;/h1&gt;
 &lt;p&gt;To look at the details of random number generation in an embedded environment, I used an STM32 chip to compare four different generators, from C&apos;s standard &lt;code&gt;rand()&lt;/code&gt; function to an external 24-bit ADC. I rendered the output as RGB565 colour matrices, so the results could be visually inspected.&lt;/p&gt;
 &lt;p&gt;&lt;span
       class=&quot;gatsby-resp-image-wrapper&quot;

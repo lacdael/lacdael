@@ -1,16 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Wisdel.uk RSS Feed]]></title><description><![CDATA[Development and news from Wisdel.uk]]></description><link>http://github.com/dylang/node-rss</link><generator>GatsbyJS</generator><lastBuildDate>Fri, 18 Dec 2026 08:25:17 GMT</lastBuildDate><item><title><![CDATA[canBUS sniffer]]></title><description><![CDATA[Building a hardware CAN bus sniffer Building a hardware canbus diagnostic tool that listens to traffic on a bus and shows the messages, with…]]></description><link>https://lacdael.github.io/latest/canbus_sniffer</link><guid isPermaLink="false">https://lacdael.github.io/latest/canbus_sniffer</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;Building a hardware CAN bus sniffer&lt;/h1&gt;
-&lt;p&gt;Building a hardware canbus diagnostic tool that listens to traffic on a bus and shows the messages, with descriptions retrieved from a lookup table: On a busy canbus system, raw CAN frames arrive much faster than you can read them in a terminal - a small display that keeps a current view of the messages on the bus, is a convenient diagnostics tool.&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Wisdel.uk RSS Feed]]></title><description><![CDATA[Development and news from Wisdel.uk]]></description><link>https://lacdael.github.io/lacdael/</link><generator>RSS for Node</generator><lastBuildDate>Tue, 22 Dec 2026 10:45:37 GMT</lastBuildDate><atom:link href="https://lacdael.github.io/lacdael/rss.xml" rel="self" type="application/rss+xml"/><item><title><![CDATA[Hardware CAN Bus Sniffer for Live J1939 Traffic]]></title><description><![CDATA[On a busy CAN bus, a status message can scroll off the terminal before I’ve read it. I built a hardware CAN bus sniffer that keeps each…]]></description><link>https://lacdael.github.io/lacdael/latest/j1939-can-bus-sniffer/</link><guid isPermaLink="false">https://lacdael.github.io/lacdael/latest/j1939-can-bus-sniffer/</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;On a busy CAN bus, a status message can scroll off the terminal before I’ve read it. I built a hardware CAN bus sniffer that keeps each message on one row and updates its count, age and payload as new frames arrive.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://youtu.be/x6b-BR5cQhU&quot;&gt;Watch on YouTube — Building a hardware CAN bus sniffer for J1939 (6:49)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span
       class=&quot;gatsby-resp-image-wrapper&quot;
       style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 800px; &quot;
     &gt;
-      &lt;span
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/0f98f/can_sniffer.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
     class=&quot;gatsby-resp-image-background-image&quot;
     style=&quot;padding-bottom: 56.49999999999999%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAALABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAGBpLkzRRf/xAAaEAACAwEBAAAAAAAAAAAAAAABAwACEQQS/9oACAEBAAEFAl2BjVeIc1RxnSy11z//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAECAQE/AT//xAAdEAACAgEFAAAAAAAAAAAAAAAAAQISEBEhQWFy/9oACAEBAAY/AlHnyWmpLXo2ExWeP//EABwQAQACAgMBAAAAAAAAAAAAAAEAIRFREDFBYf/aAAgBAQABPyHemqEOiaGAT2VPsYbsYUZMOuP/2gAMAwEAAgADAAAAENTv/8QAFREBAQAAAAAAAAAAAAAAAAAAARD/2gAIAQMBAT8QWf/EABQRAQAAAAAAAAAAAAAAAAAAABD/2gAIAQIBAT8QP//EABwQAQEAAgIDAAAAAAAAAAAAAAERAEEhMRBhkf/aAAgBAQABPxB0qb9HR3gB0oGp6HAEaCmOIjAIy84CA1OBPh4//9k=&apos;); background-size: cover; display: block;&quot;
   &gt;&lt;/span&gt;
   &lt;img
         class=&quot;gatsby-resp-image-image&quot;
-        alt=&quot; canbus Sniffer Image &quot;
+        alt=&quot;Hardware CAN bus sniffer with a live traffic display&quot;
         title=&quot;&quot;
         src=&quot;/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/4b190/can_sniffer.jpg&quot;
         srcset=&quot;/lacdael/static/5598689e43a99f7b23fa6eca2310bdce/e07e9/can_sniffer.jpg 200w,
@@ -24,14 +31,13 @@
         loading=&quot;lazy&quot;
         decoding=&quot;async&quot;
       /&gt;
-    &lt;/span&gt;
-&lt;a href=&quot;https://youtu.be/x6b-BR5cQhU&quot;&gt; Watch the Video &lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;J1939 messages&lt;/h2&gt;
-&lt;p&gt;A J1939 CAN frame provides a PGN ( parameter group number ) identifier along with the payload. The PGN identifies the type of message the canbus frame is.&lt;/p&gt;
-&lt;p&gt;Reading diagnostic trouble codes are another form doing diagnostics on a canbus. Fault-code documents explain particular codes, which along with looking up PGNs message names, involves the same approach of looking up a number to find a description.&lt;/p&gt;
-&lt;h2&gt;The PGN J1939 lookup file&lt;/h2&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;h2&gt;How the sniffer identifies J1939 messages&lt;/h2&gt;
+&lt;p&gt;The sniffer extracts the Parameter Group Number (PGN) from the CAN identifier and looks up its description. For example, PGN 44288 appears on screen as Agricultural Guidance System Command.&lt;/p&gt;
+&lt;h2&gt;Benchmarking J1939 PGN lookups&lt;/h2&gt;
 &lt;p&gt;The PGN description label needs to come from somewhere. The official J1939 spreadsheet dataset was used to build a lookup file. Each record in the file contains a PGN and a fixed amount of space for its label. The device therefore knows exactly how large a record is and can search it efficiently.&lt;/p&gt;
-&lt;p&gt;I compared the time taken to lookup data stored as JSON, CSV and fixed-width records:&lt;/p&gt;
+&lt;p&gt;I compared the time taken to look up data stored as JSON, CSV and fixed-width records:&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;./build/j1939_lookup 44288
 Key: 44288  Test Count: 100
 CSV        14050 ns/lookup  value: Agricultural Guidance System Command
@@ -39,13 +45,14 @@ JSON        2320 ns/lookup  value: Agricultural Guidance System Command
 TXT           49 ns/lookup  value: Agricultural Guidance System Command
 &lt;/code&gt;&lt;/pre&gt;
 &lt;h2&gt;Keeping up with the bus&lt;/h2&gt;
-&lt;p&gt;The canbus RTOS task receives a canbus packet and puts a small copy of it on a queue. A second task maintains a cache with timings and source and destination pairings, and looks up the PGN label. It sends updates for changed display lines to the display task through another queue.&lt;/p&gt;
+&lt;p&gt;The CAN bus RTOS task receives a CAN bus packet and puts a small copy of it on a queue. A second task maintains a cache with timings and source and destination pairings, and looks up the PGN label. It sends updates for changed display lines to the display task through another queue.&lt;/p&gt;
 &lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;CAN interface → CAN task → frame queue → lookup and cache task
                                          ↓ changed-row queue
                                       display task → screen
 &lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The display is slower than the canbus, so I do not redraw the whole screen for every received frame. The cache keeps one row for each message identity, and the screen only clears and redraws rows that changed.&lt;/p&gt;
-&lt;p&gt;For a test, an isobus Virtual Terminal server and a Virtual Terminal client communicating on a canbus was listened in on.&lt;/p&gt;
+&lt;p&gt;The display is slower than the CAN bus, so I do not redraw the whole screen for every received frame. The cache keeps one row for each message identity, and the screen only clears and redraws rows that changed.&lt;/p&gt;
+&lt;h2&gt;Reading a live ISOBUS capture&lt;/h2&gt;
+&lt;p&gt;I monitored traffic between an ISOBUS Virtual Terminal and a client. In the first row, the sniffer has seen ten VT status messages. The most recent arrived 0.9 seconds ago.&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;Age:  0.9s  Count:    10  A2-&gt;&gt;FF E600#FEA1010102010003 Virtual Terminal-to-Node : VT Status message
 Age:  7.9s  Count:     1  A1-&gt;&gt;FF FE0D#01FFFFFFFFFFFFFF Working Set Master
 Age:  0.8s  Count:     7  A1-&gt;&gt;A2 E700#FF0003FFFFFFFFFF Node-to-Virtual Terminal : ECU CF Status message
@@ -63,8 +70,9 @@ Age:  3.5s  Count:     1  A2-&gt;&gt;A1 E600#D1FFFFFFFF00FFFF Virtual Terminal-t
 Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Terminal : Change Numberic value command
 &lt;/code&gt;&lt;/pre&gt;
 &lt;h2&gt;Conclusion&lt;/h2&gt;
-&lt;p&gt;The sniffer provides a way to follow CAN traffic without trying to read every raw frame. It collects CAN bus frames, looks up the PGN where possible, and keeps a manageable cached list for the display. This makes it easier to inspect the messages being sent.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Random Number Generation]]></title><description><![CDATA[Random number generation on STM32 To look at the details of random number generation in an embedded environment, I used an STM32 chip to…]]></description><link>https://lacdael.github.io/latest/rand</link><guid isPermaLink="false">https://lacdael.github.io/latest/rand</guid><pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h1&gt;Random number generation on STM32&lt;/h1&gt;
-&lt;p&gt;To look at the details of random number generation in an embedded environment, I used an STM32 chip to compare four different generators, from C&apos;s standard &lt;code&gt;rand()&lt;/code&gt; function to an external 24-bit ADC. I rendered the output as RGB565 colour matrices, so the results could be visually inspected.&lt;/p&gt;
+&lt;p&gt;The sniffer provides a way to follow CAN traffic without trying to read every raw frame. It collects CAN bus frames, looks up the PGN where possible, and keeps a manageable cached list for the display. This makes it easier to inspect the messages being sent.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/channel/UCxTCnunz80J8x2z6h2_MmPg/&quot;&gt;Explore more embedded systems projects on my YouTube channel&lt;/a&gt;.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[STM32 Random Number Generation Compared in Four Tests]]></title><description><![CDATA[What does a sequence of random numbers look like? I tested four generators on an STM32 and displayed each sequence as a grid of RGB56…]]></description><link>https://lacdael.github.io/lacdael/latest/stm32-random-number-generators/</link><guid isPermaLink="false">https://lacdael.github.io/lacdael/latest/stm32-random-number-generators/</guid><pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;What does a sequence of random numbers look like? I tested four generators on an STM32 and displayed each sequence as a grid of RGB565 pixels. That gave me a way to compare two software routines with readings from two analogue-to-digital converters (ADCs).&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://youtu.be/dHOkNk_qrz0&quot;&gt;Watch on YouTube — How random is random? Four generators tested on STM32 (4:19)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span
       class=&quot;gatsby-resp-image-wrapper&quot;
       style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 800px; &quot;
@@ -82,7 +90,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
   &gt;&lt;/span&gt;
   &lt;img
         class=&quot;gatsby-resp-image-image&quot;
-        alt=&quot; Random numbers generated &quot;
+        alt=&quot;RGB565 colour grids generated from four STM32 random number tests&quot;
         title=&quot;&quot;
         src=&quot;/lacdael/static/275320f490c9a298d0a8d6877631189e/5a190/rand.png&quot;
         srcset=&quot;/lacdael/static/275320f490c9a298d0a8d6877631189e/772e8/rand.png 200w,
@@ -98,16 +106,16 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
       /&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://youtu.be/dHOkNk_qrz0&quot;&gt; Random number generation &lt;/a&gt;&lt;/p&gt;
 &lt;h2&gt;Entropy and random numbers&lt;/h2&gt;
-&lt;p&gt;Entropy is important for encryption - secret keys need to be difficult to guess or reproduce. Randomness is also useful in games and in communication, where outcomes need to be unexpected, and random delays are used to reduced the likelihood of transmission conflicts.&lt;/p&gt;
+&lt;p&gt;Entropy is important for encryption - secret keys need to be difficult to guess or reproduce. Randomness is also useful in games and in communication, where outcomes need to be unexpected, and random delays are used to reduce the likelihood of transmission conflicts.&lt;/p&gt;
 &lt;h2&gt;Pseudorandom generators and physical noise&lt;/h2&gt;
 &lt;p&gt;A pseudorandom generator produces a repeatable sequence from a seed. It does not create fresh entropy. Practical secure systems often combine a physical entropy source with a cryptographically secure generator.&lt;/p&gt;
 &lt;h2&gt;Test setup&lt;/h2&gt;
 &lt;p&gt;Two random generators used software routines. The third test sampled the STM32&apos;s internal temperature sensor through its ADC, and used the reading&apos;s lower noisy bit to construct a uint16_t. The fourth test used an external 24-bit ADC, and used the lower noisy 4 and 5 bits to construct a uint16_t.&lt;/p&gt;
 &lt;h2&gt;Comparing the output&lt;/h2&gt;
-&lt;p&gt;The generated colour matrix images provided a visual comparison of the four random number generation method. Getting good entropy is a serious matter, especially when cryptographic security relies on it.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[WAV looper]]></title><description><![CDATA[To gain hands-on experience of working with cross-task data streams in an RTOS environment, audio playback from an SD card is a good place…]]></description><link>https://lacdael.github.io/latest/rtos_SD_i2s_wav_looper</link><guid isPermaLink="false">https://lacdael.github.io/latest/rtos_SD_i2s_wav_looper</guid><pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;To gain hands-on experience of working with cross-task data streams in an RTOS environment, audio playback from an SD card is a good place to start. You can hear immediately when there is an issue with the handling of the stream.&lt;/p&gt;
-&lt;p&gt;The aim was to make a prototype device with a touch screen user interface to control the behaviour of the device, an SD card to read WAV file audio data from, and an I2S interface to send audio data out of.&lt;/p&gt;
+&lt;p&gt;Each 16-bit value sets the colour of one pixel. Look for stripes or repeating blocks across the grids. A visual comparison can reveal patterns, but it cannot establish how much entropy a generator produces.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/channel/UCxTCnunz80J8x2z6h2_MmPg/&quot;&gt;Explore more embedded systems projects on my YouTube channel&lt;/a&gt;.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[ESP32 Audio Looper with SD Card and I2S Playback]]></title><description><![CDATA[I built a touchscreen ESP32 audio looper to hear what happens when two RTOS tasks fall out of step. One reads WAV files from an SD card. The…]]></description><link>https://lacdael.github.io/lacdael/latest/esp32-audio-looper/</link><guid isPermaLink="false">https://lacdael.github.io/lacdael/latest/esp32-audio-looper/</guid><pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;I built a touchscreen ESP32 audio looper to hear what happens when two RTOS tasks fall out of step. One reads WAV files from an SD card. The other sends samples to the I2S audio interface. If the next buffer arrives late, you hear a gap in the loop.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://youtu.be/VDJUYpTmiQ8&quot;&gt;Watch on YouTube — Building an ESP32 audio looper from scratch (5:27)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span
       class=&quot;gatsby-resp-image-wrapper&quot;
       style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 800px; &quot;
@@ -125,7 +133,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
   &gt;&lt;/span&gt;
   &lt;img
         class=&quot;gatsby-resp-image-image&quot;
-        alt=&quot;WAV Looper Image&quot;
+        alt=&quot;ESP32 WAV looper with touchscreen controls&quot;
         title=&quot;&quot;
         src=&quot;/lacdael/static/cfb76b5e874218bf5216fa2367c2be3d/4b190/looper.jpg&quot;
         srcset=&quot;/lacdael/static/cfb76b5e874218bf5216fa2367c2be3d/e07e9/looper.jpg 200w,
@@ -141,8 +149,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
       /&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://youtu.be/VDJUYpTmiQ8&quot;&gt;Watch the Video&lt;/a&gt;&lt;/p&gt;
-&lt;h1&gt;WAV files&lt;/h1&gt;
+&lt;h2&gt;Reading WAV files from the SD card&lt;/h2&gt;
 &lt;p&gt;WAV files are ideal for an embedded environment, as the file format contains uncompressed pulse-code modulation data, which can directly be sent to an audio chip. This means there is no overhead for decompression and decoding. The header of the WAV file contains all the relevant data needed to process the data.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Sample rate&lt;/li&gt;
@@ -153,7 +160,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
 &lt;/ul&gt;
 &lt;h2&gt;Rendering the WAV file&lt;/h2&gt;
 &lt;p&gt;A selected region of the WAV file was rendered in the UI. This was done by using the header data of the audio file to calculate the bars that needed to be rendered to represent a section of the audio file.&lt;/p&gt;
-&lt;h1&gt;RTOS&lt;/h1&gt;
+&lt;h2&gt;Streaming audio between RTOS tasks&lt;/h2&gt;
 &lt;p&gt;The system was made up of 3 main tasks:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;SD card task reading data from the SPI interface connected to the SD card.&lt;/li&gt;
@@ -162,9 +169,11 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
 &lt;/ul&gt;
 &lt;p&gt;The basic flow of audio data is from the SD card into audio buffers. The audio buffers are then handed off to the audio task via queue messages, and the audio buffer data is sent out via I2S.&lt;/p&gt;
 &lt;p&gt;The SD card and I2S interface don&apos;t necessarily operate at the same rate, and so a reasonable buffer size is needed to enable the producer and consumer tasks to work together. If I2S drains the audio buffer data faster than the SD task can provide new audio data, then the audio stream will be interrupted and the result will be audible.&lt;/p&gt;
-&lt;h2&gt;Audio Buffers&lt;/h2&gt;
+&lt;h3&gt;Double buffering for I2S playback&lt;/h3&gt;
 &lt;p&gt;Two audio buffers were created. The SD card producer task filled one buffer, then used a queue message to hand off ownership of the buffer to the audio I2S task. The SD card task then started filling the second buffer. When the I2S audio task was finished with the first buffer, ownership of the two buffers was swapped via queue message signalling. This then continued.&lt;/p&gt;
-&lt;p&gt;An alternative method would be to have a shared ring buffer, and then use queue messages to signal the head and tail positions in the ring buffer once a batch of processing has completed.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Virtual Terminal Client]]></title><description><![CDATA[The ISOBUS standard allows for the creation of custom control systems. As a demonstration, a Virtual Terminal (VT) is used with a VT client…]]></description><link>https://lacdael.github.io/latest/vt_client</link><guid isPermaLink="false">https://lacdael.github.io/latest/vt_client</guid><pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;The ISOBUS standard allows for the creation of custom control systems. As a demonstration, a Virtual Terminal (VT) is used with a VT client connected to a pump and a flow meter to create a minimal watering system.&lt;/p&gt;
+&lt;p&gt;An alternative method would be to have a shared ring buffer, and then use queue messages to signal the head and tail positions in the ring buffer once a batch of processing has completed.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/channel/UCxTCnunz80J8x2z6h2_MmPg/&quot;&gt;Explore more embedded systems projects on my YouTube channel&lt;/a&gt;.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[ESP32 ISOBUS Watering System with a Virtual Terminal]]></title><description><![CDATA[I built an ESP32 watering system that lets me adjust pump speed and see the flow rate on an ISOBUS Virtual Terminal (VT). The ESP32 acts as…]]></description><link>https://lacdael.github.io/lacdael/latest/esp32-isobus-watering-system/</link><guid isPermaLink="false">https://lacdael.github.io/lacdael/latest/esp32-isobus-watering-system/</guid><pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;I built an ESP32 watering system that lets me adjust pump speed and see the flow rate on an ISOBUS Virtual Terminal (VT). The ESP32 acts as the VT client. It receives button presses over the CAN bus and sends back readings for a live bar graph.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://youtu.be/ZsxDqk91uNM&quot;&gt;Watch on YouTube — Building an ISOBUS watering system with an ESP32 (4:35)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span
       class=&quot;gatsby-resp-image-wrapper&quot;
       style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 800px; &quot;
@@ -182,7 +191,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
   &gt;&lt;/span&gt;
   &lt;img
         class=&quot;gatsby-resp-image-image&quot;
-        alt=&quot;Virtual Terminal Client&quot;
+        alt=&quot;ISOBUS Virtual Terminal interface for pump control and flow monitoring&quot;
         title=&quot;&quot;
         src=&quot;/lacdael/static/ff7bf0f1fd4a95b934126df00c01ad4f/5a190/vt_client.png&quot;
         srcset=&quot;/lacdael/static/ff7bf0f1fd4a95b934126df00c01ad4f/772e8/vt_client.png 200w,
@@ -198,8 +207,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
       /&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://youtu.be/Tpx4FaQ9Oog&quot;&gt;Watch the Video&lt;/a&gt;&lt;/p&gt;
-&lt;h1&gt;VT Client&lt;/h1&gt;
+&lt;h2&gt;How the ESP32 connects to the Virtual Terminal&lt;/h2&gt;
 &lt;p&gt;To interact with an ISOBUS Virtual Terminal (VT), a VT client must perform the following steps as defined by the standard:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Undergo CAN bus address claiming.&lt;/li&gt;
@@ -209,10 +217,13 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
 &lt;li&gt;Upload its serialised user interface using the transport protocol for packetisation.&lt;/li&gt;
 &lt;li&gt;Send user interface updates and listen for user interface events.&lt;/li&gt;
 &lt;/ol&gt;
+&lt;h2&gt;Controlling pump speed and displaying flow rate&lt;/h2&gt;
 &lt;p&gt;I used &lt;a href=&quot;https://github.com/moehman/PoolEditDist&quot;&gt;Pool Edit&lt;/a&gt; to create a minimal ISOBUS user interface consisting of a bar graph and two buttons.&lt;/p&gt;
 &lt;p&gt;The VT client hardware is connected to a pump through a PWM driver and to a flow meter connected to an input pin configured with an interrupt to monitor pulse counts.&lt;/p&gt;
 &lt;p&gt;Once the VT client is initialised, the calculated and scaled flow rate value is sent to the VT to update the bar graph on the user interface using an object ID reference.&lt;/p&gt;
-&lt;p&gt;When a button is pressed on the VT, a message is sent to the VT client containing an object ID reference and a key code value. The VT client then performs the action associated with that object ID and key code. In this demonstration, the action adjusts the PWM output, which controls the pump speed.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[LoRaWAN Network]]></title><description><![CDATA[To get familiar with the inner workings of a LoRaWAN network, I set up a network using a single basic LoRa node, a Heltec HT-M00 Gateway…]]></description><link>https://lacdael.github.io/latest/lorawan</link><guid isPermaLink="false">https://lacdael.github.io/latest/lorawan</guid><pubDate>Sat, 04 Apr 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;To get familiar with the inner workings of a LoRaWAN network, I set up a network using a single basic LoRa node, a Heltec HT-M00 Gateway, and a ChirpStack server.&lt;/p&gt;
+&lt;p&gt;When a button is pressed on the VT, a message is sent to the VT client containing an object ID reference and a key code value. The VT client then performs the action associated with that object ID and key code. In this demonstration, the action adjusts the PWM output, which controls the pump speed.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/channel/UCxTCnunz80J8x2z6h2_MmPg/&quot;&gt;Explore more embedded systems projects on my YouTube channel&lt;/a&gt;.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Building a LoRaWAN Network with ESP32 and ChirpStack]]></title><description><![CDATA[I set up a small LoRaWAN network to follow a message from an ESP32 node to a ChirpStack server. A Heltec HT-M00 gateway sits between them…]]></description><link>https://lacdael.github.io/lacdael/latest/esp32-lorawan-chirpstack/</link><guid isPermaLink="false">https://lacdael.github.io/lacdael/latest/esp32-lorawan-chirpstack/</guid><pubDate>Sat, 04 Apr 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;I set up a small LoRaWAN network to follow a message from an ESP32 node to a ChirpStack server. A Heltec HT-M00 gateway sits between them. Here’s how I configured each part and connected the node using Activation by Personalization (ABP).&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://youtu.be/Tpx4FaQ9Oog&quot;&gt;Watch on YouTube — ESP32 and ChirpStack LoRaWAN network demo (6:09)&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span
       class=&quot;gatsby-resp-image-wrapper&quot;
       style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 800px; &quot;
@@ -230,7 +241,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
   &gt;&lt;/span&gt;
   &lt;img
         class=&quot;gatsby-resp-image-image&quot;
-        alt=&quot; LoRaWAN Network Image &quot;
+        alt=&quot;LoRaWAN network with an ESP32 node and Heltec HT-M00 gateway&quot;
         title=&quot;&quot;
         src=&quot;/lacdael/static/4f93cddea75ac76fc1b5c349392a8a63/4b190/loRaWAN.jpg&quot;
         srcset=&quot;/lacdael/static/4f93cddea75ac76fc1b5c349392a8a63/e07e9/loRaWAN.jpg 200w,
@@ -246,8 +257,7 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
       /&gt;
   &lt;/a&gt;
     &lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://youtu.be/Tpx4FaQ9Oog&quot;&gt; Watch the Video &lt;/a&gt;&lt;/p&gt;
-&lt;h1&gt;LoRaWAN Node&lt;/h1&gt;
+&lt;h2&gt;Configuring the ESP32 LoRaWAN node&lt;/h2&gt;
 &lt;p&gt;A node will have a base frequency, which is determined by legal regulations in your jurisdiction, and will dictate the physical antenna used. Radio channels are then created by dividing sections of frequency bands based on the selected bandwidth, derived from the base frequency.&lt;/p&gt;
 &lt;p&gt;LoRa module settings for a LoRaWAN network:&lt;/p&gt;
 &lt;table&gt;
@@ -293,13 +303,13 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
 &lt;p&gt;Frequency channel usage is defined by regional legislation. In short, specific frequency channels should not be overused.&lt;/p&gt;
 &lt;p&gt;Specifications are provided by the LoRa Alliance:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://resources.lora-alliance.org/&quot;&gt;https://resources.lora-alliance.org/&lt;/a&gt;&lt;/p&gt;
-&lt;h1&gt;LoRaWAN Gateway&lt;/h1&gt;
+&lt;h2&gt;Connecting the Heltec HT-M00 gateway&lt;/h2&gt;
 &lt;p&gt;The gateway listens on multiple frequencies, receives and demodulates LoRaWAN radio packets, and then passes the data to the application layer.&lt;/p&gt;
 &lt;p&gt;The LoRa node and gateway must have frequency settings that correspond to each other.&lt;/p&gt;
 &lt;p&gt;The Heltec HT-M00 Gateway uses the Semtech UDP packet forwarder protocol to forward data received from a LoRaWAN node to the network server.&lt;/p&gt;
-&lt;h1&gt;LoRaWAN Network Server&lt;/h1&gt;
+&lt;h2&gt;Setting up the ChirpStack network server&lt;/h2&gt;
 &lt;p&gt;The network server handles session establishment, payload decryption, and network routing.&lt;/p&gt;
-&lt;h2&gt;Activation By Personalization (ABP)&lt;/h2&gt;
+&lt;h3&gt;Activation by Personalization (ABP)&lt;/h3&gt;
 &lt;p&gt;If a LoRaWAN node uses ABP to connect to a network server, it can start sending data immediately. There is no need for a join procedure to establish a session.&lt;/p&gt;
 &lt;p&gt;The LoRaWAN network server must know a node’s:&lt;/p&gt;
 &lt;ul&gt;
@@ -307,4 +317,5 @@ Age:  0.9s  Count:     2  A1-&gt;&gt;A2 E700#A80301FF32000000 Node-to-Virtual Te
 &lt;li&gt;Network Session Key (NwkSKey)&lt;/li&gt;
 &lt;li&gt;Application Session Key (AppSKey)&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Advanced Encryption Standard (AES) is used to encrypt data and ensure authenticity.&lt;/p&gt;</content:encoded></item></channel></rss>
+&lt;p&gt;Advanced Encryption Standard (AES) is used to encrypt data and ensure authenticity.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/channel/UCxTCnunz80J8x2z6h2_MmPg/&quot;&gt;Explore more embedded systems projects on my YouTube channel&lt;/a&gt;.&lt;/p&gt;</content:encoded></item></channel></rss>
